@@ -11,6 +11,8 @@
     ./neovim.nix
     ./nixpkgs.nix
     ./python.nix
+    ./fonts.nix
+    ./electronics.nix
   ];
 
   development = {
@@ -23,5 +25,7 @@
     devenv.enable = lib.mkDefault true;
     hugo.enable = lib.mkDefault true;
     nixpkgs.enable = lib.mkDefault true;
+    fonts.enable = lib.mkDefault false;
+    electronics.enable = lib.mkDefault false;
   };
 }
