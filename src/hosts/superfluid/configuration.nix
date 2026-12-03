@@ -46,9 +46,9 @@
     utils.enable = true;
   };
 
-  development = {
-    fonts.enable = true;
-  };
+  # development = {
+  #   fonts.enable = true;
+  # };
 
   system-services.syncthing.enable = true;
   services.syncthing.settings.folders = {

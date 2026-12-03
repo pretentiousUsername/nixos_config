@@ -11,6 +11,11 @@
       deja-dup
       ghostscript
       poppler-utils
+      hunspell
+      hunspellDicts.en-us
+      mythes
+      hyphen
+      hyphenDicts.en-us
     ];
   };
 }
