@@ -46,6 +46,8 @@
     utils.enable = true;
   };
 
+  internet.chromium.enable = true;
+
   # development = {
   #   fonts.enable = true;
   # };

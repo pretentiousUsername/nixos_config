@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs = {
-        url = "github:nixos/nixpkgs?ref=nixos-26.05";
+        url = "github:nixos/nixpkgs?ref=nixos-26.11";
     };
 
     nixpkgs-unstable = {
@@ -12,6 +12,7 @@
 
     nixpkgs-sc-update = {
         url = "github:pretentiousUsername/nixpkgs?ref=supercollider-3.14.1";
+        follows = "nixpkgs-unstable";
     };
 
     sops-nix = {
