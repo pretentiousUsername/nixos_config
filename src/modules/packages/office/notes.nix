@@ -9,7 +9,7 @@
     users.users.pines.packages = with pkgs; [
       anytype
       zettlr
-      zotero
+      # zotero
       # rcu
     ];
   };

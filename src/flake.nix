@@ -12,7 +12,7 @@
 
     nixpkgs-sc-update = {
         url = "github:pretentiousUsername/nixpkgs?ref=supercollider-3.14.1";
-        follows = "nixpkgs-unstable";
+        # follows = "nixpkgs-unstable";
     };
 
     sops-nix = {
@@ -22,7 +22,7 @@
     
     nixos-hardware = {
         url = "github:NixOS/nixos-hardware";
-        inputs.nixpkgs.follows = "nixpkgs";
+        # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     musnix = {
