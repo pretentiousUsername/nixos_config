@@ -10,6 +10,10 @@
         url = "github:nixos/nixpkgs?ref=nixos-unstable";
     };
 
+    nixpkgs-old = {
+        url = "github:nixos/nixpkgs?ref=nixos-26.05";
+    };
+
     nixpkgs-sc-update = {
         url = "github:pretentiousUsername/nixpkgs?ref=supercollider-3.14.1";
         # follows = "nixpkgs-unstable";
@@ -30,13 +34,14 @@
     };
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, nixpkgs-sc-update, ... } @ inputs:
+  outputs = { self, nixpkgs, nixpkgs-unstable, nixpkgs-sc-update, nixpkgs-old, ... } @ inputs:
     let
         system = "x86_64-linux";
         # system = "${pkgs.stdenv.hostPlatform.system}";
         pkgs = nixpkgs.legacyPackages.${system};
         pkgs-unstable = nixpkgs-unstable.legacyPackages.${system};
         pkgs-sc-update = nixpkgs-sc-update.legacyPackages.${system};
+        pkgs-old = nixpkgs-old.legacyPackages.${system};
     in
     {
         nixosConfigurations = {
@@ -45,6 +50,7 @@
                     inherit inputs;
                     inherit pkgs-unstable;
                     inherit pkgs-sc-update;
+                    inherit pkgs-old;
                 };
                 modules = [
                     inputs.nixos-hardware.nixosModules.framework-amd-ai-300-series

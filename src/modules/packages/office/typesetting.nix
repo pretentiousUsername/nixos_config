@@ -1,4 +1,4 @@
-{ pkgs, config, lib, ... }:
+{ pkgs, pkgs-old, config, lib, ... }:
 
 {
   options = {
@@ -6,11 +6,12 @@
   };
 
   config = lib.mkIf config.office.typesetting.enable {
-    users.users.pines.packages = with pkgs; [
+    users.users.pines.packages = (with pkgs; [
       pandoc
-      haskellPackages.pandoc-crossref
       texliveFull
       typst
-    ];
+    ]) ++ (with pkgs-old; [
+      haskellPackages.pandoc-crossref
+    ]);
   };
 }
