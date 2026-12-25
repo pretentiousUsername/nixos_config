@@ -1,4 +1,4 @@
-{ pkgs, config, lib, ... }:
+{ pkgs, pkgs-unstable, config, lib, ... }:
 
 {
   options = {
@@ -6,11 +6,12 @@
   };
 
   config = lib.mkIf config.office.notes.enable {
-    users.users.pines.packages = with pkgs; [
+    users.users.pines.packages = (with pkgs; [
       anytype
       zettlr
-      zotero
       # rcu
-    ];
+    ]) ++ (with pkgs-unstable; [
+      zotero
+    ]);
   };
 }
