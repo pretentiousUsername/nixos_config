@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, config, lib, ... }:
+{ pkgs, pkgs-zotero, config, lib, ... }:
 
 {
   options = {
@@ -6,11 +6,16 @@
   };
 
   config = lib.mkIf config.office.notes.enable {
+
+  nixpkgs.config.permittedInsecurePackages = [
+      "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
+
     users.users.pines.packages = (with pkgs; [
       anytype
       zettlr
       # rcu
-    ]) ++ (with pkgs-unstable; [
+    ]) ++ (with pkgs-zotero; [
       zotero
     ]);
   };
