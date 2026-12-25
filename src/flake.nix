@@ -19,10 +19,6 @@
         # follows = "nixpkgs-unstable";
     };
 
-    nixpkgs-zotero = {
-      url = "https://github.com/NixOS/nixpkgs/pull/572466.diff";
-    };
-
     sops-nix = {
         url = "github:Mic92/sops-nix";
         # inputs.nixpkgs.follows = "nixpkgs"; # doesn't play well for some reason
@@ -46,7 +42,6 @@
         pkgs-unstable = nixpkgs-unstable.legacyPackages.${system};
         pkgs-sc-update = nixpkgs-sc-update.legacyPackages.${system};
         pkgs-old = nixpkgs-old.legacyPackages.${system};
-        pkgs-zotero = nixpkgs-zotero.legacyPackages.${system};
     in
     {
         nixosConfigurations = {
