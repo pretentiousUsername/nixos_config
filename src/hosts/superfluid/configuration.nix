@@ -46,6 +46,8 @@
     utils.enable = true;
   };
 
+  system-config.flashing.enable = true;
+
   internet.chromium.enable = true;
 
   # development = {

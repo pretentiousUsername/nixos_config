@@ -9,6 +9,7 @@
     ./shell.nix
     ./misc.nix
     ./fonts.nix
+    ./usb-flashing.nix
   ];
 
   system-config = {
@@ -19,5 +20,6 @@
     network.enable = lib.mkDefault true;
     shell.enable = lib.mkDefault true;
     misc.enable = lib.mkDefault true;
+    usb-flashing.enable = lib.mkDefault false;
   };
 }
