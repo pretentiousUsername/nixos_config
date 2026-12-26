@@ -11,6 +11,7 @@
     ./media
     ./music
     ./office
+    ./hardware
   ];
 
 }
