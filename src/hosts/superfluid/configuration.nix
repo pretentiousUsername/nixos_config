@@ -46,7 +46,7 @@
     utils.enable = true;
   };
 
-  system-config.flashing.enable = true;
+  system-config.usb-flashing.enable = true;
 
   internet.chromium.enable = true;
 

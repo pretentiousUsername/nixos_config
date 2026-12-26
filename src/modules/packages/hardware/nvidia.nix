@@ -5,7 +5,11 @@
     system-hardware.nvidia = {
       enable = lib.mkEnableOption "Enable nvidia drivers.";
       proprietary = lib.mkEnableOption "Use proprietary-ish kernel modules instead of the fully libre nouveau drivers.";
-      branch = lib.mkOption "Choose the branch for the nvidia drivers.";
+      branch = lib.mkOption {
+        default = "stable";
+        type = lib.types.str;
+        description = "Choose the branch for the nvidia drivers.";
+      };
       power-management = lib.mkEnableOption "Choose whether or not there should be power management.";
     };
   };
@@ -18,7 +22,7 @@
 
     hardware = {
       graphics.enable = true;
-      hardware.nvidia = {
+      nvidia = {
         open = ! config.system-hardware.proprietary;
         branch = config.system-hardware.branch;
         modesetting.enable = true;
