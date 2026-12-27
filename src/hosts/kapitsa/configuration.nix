@@ -1,0 +1,63 @@
+{ config, networking, hardware, services, inputs, ... }:
+
+{
+  imports = [
+    ./hardware-configuration.nix
+  ];
+
+  networking.hostName = "kapitsa"; # Define your hostname.
+
+  fonts.fontconfig = {
+    antialias = true;
+    hinting = {
+      enable = true;
+      style = "slight";
+    };
+    subpixel.rgba = "rgb";
+  };
+
+  desktop.plasma.enable = true;
+
+  services.displayManager = {
+    defaultSession = "sddm";
+  };
+
+  office = {
+    finance.enable = true;
+    libreoffice.enable = true;
+    notes.enable = true;
+    printing.enable = false;
+    typesetting.enable = true;
+    utils.enable = true;
+  };
+
+  internet.chromium.enable = false;
+
+  # development = {
+  #   fonts.enable = true;
+  # };
+
+  system-services.syncthing.enable = true;
+  services.syncthing.settings.folders = {
+    "Music" = {
+      devices = [ "molecule" ];
+    };
+  };
+
+
+  # ALSA UCM prevents the microphone from working on Framework laptops for
+  # some reason. (See <https://github.com/NixOS/nixos-hardware/issues/1603>.)
+  services.pipewire.wireplumber.extraConfig.no-ucm = {
+    "monitor.alsa.properties" = {
+      "alsa.use-ucm" = false;
+    };
+  };
+
+  # This value determines the NixOS release from which the default
+  # settings for stateful data, like file locations and database versions
+  # on your system were taken. It‘s perfectly fine and recommended to leave
+  # this value at the release version of the first install of this system.
+  # Before changing this value read the documentation for this option
+  # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
+  system.stateVersion = "26.11"; # Did you read the comment?
+}
