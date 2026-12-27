@@ -4,7 +4,7 @@
 
 rebuild() {
     set -e
-    pushd ~/Projects/dotfiles/nixos/src
+    pushd $(pwd)/src
     
     git diff -U0 "*.nix"
     git add .
@@ -30,7 +30,7 @@ rebuild() {
 
 upgrade() {
     set -e
-    pushd ~/Projects/dotfiles/nixos/src
+    pushd $(pwd)/src
     
     git diff -U0 "*.nix"
     git add .
