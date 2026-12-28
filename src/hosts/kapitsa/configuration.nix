@@ -98,23 +98,32 @@
     };
   };
 
-  fileSystems."/run/media/4TbInternal" = {
+  fileSystems."/mnt/4TbInternal" = {
     device = "/dev/disk/by-uuid/96191aeb-40d5-46c8-b4dc-75d263c749a9";
     fsType = "ext4";
     options = [
       "nofail"
-      "users"
+      # "users"
       "x-gvfs-show"
+      "noatime"
+      "rw"
+      "suid"
+      "async"
+      "dev"
+      "exec"
+      "utf8"
     ];
   };
 
-  fileSystems."/run/media/1TbInternal" = {
+  fileSystems."/mnt/1TbInternal" = {
     device = "/dev/disk/by-uuid/e6c25061-70de-4bbf-9b29-63ad17585e07";
     fsType = "ext4";
     options = [
       "nofail"
       "users"
       "x-gvfs-show"
+      "noatime"
+      "rw"
     ];
   };
 
