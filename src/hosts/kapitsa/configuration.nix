@@ -98,12 +98,14 @@
     };
   };
 
+  # If you want to use these, you'll need to give yourself permission with
+  # sudo chown <user>:<group> <mount_point>
   fileSystems."/mnt/4TbInternal" = {
     device = "/dev/disk/by-uuid/96191aeb-40d5-46c8-b4dc-75d263c749a9";
     fsType = "ext4";
     options = [
       "nofail"
-      # "users"
+      "users"
       "x-gvfs-show"
       "noatime"
       "rw"
@@ -124,6 +126,11 @@
       "x-gvfs-show"
       "noatime"
       "rw"
+      "suid"
+      "async"
+      "dev"
+      "exec"
+      "utf8"
     ];
   };
 
