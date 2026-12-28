@@ -9,7 +9,7 @@
   config = lib.mkIf config.gaming.steam.enable {
     programs.steam = {
       enable = true;
-      package = pkgs.steam-unwrapped;
+      # package = pkgs.steam-unwrapped;
     };
   };
 }
