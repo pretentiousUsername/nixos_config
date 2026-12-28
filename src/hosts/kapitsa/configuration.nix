@@ -31,6 +31,11 @@
     utils.enable = true;
   };
 
+  gaming = {
+    steam.enable = true;
+    heroic-launcher.enable = true;
+  }
+
   internet.chromium.enable = false;
 
   # development = {
@@ -39,9 +44,39 @@
 
   system-services.syncthing.enable = true;
   services.syncthing.settings.folders = {
+    
     "Music" = {
-      devices = [ "molecule" ];
+      devices = [ "molecule" "kapitsa" ];
     };
+
+    "Pictures" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Documents" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Videos" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Projects" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Music projects" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Pandoc" = {
+      devices = [ "superfluid" ];
+    };
+
+    "Fonts" = {
+      devices = [ "superfluid" ];
+    };
+
   };
 
 

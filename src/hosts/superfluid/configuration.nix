@@ -56,9 +56,39 @@
 
   system-services.syncthing.enable = true;
   services.syncthing.settings.folders = {
+
     "Music" = {
-      devices = [ "molecule" ];
+      devices = [ "molecule" "kapitsa" ];
     };
+
+    "Pictures" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Documents" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Videos" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Projects" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Music projects" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Pandoc" = {
+      devices = [ "kapitsa" ];
+    };
+
+    "Fonts" = {
+      devices = [ "kapitsa" ];
+    };
+
   };
 
 
