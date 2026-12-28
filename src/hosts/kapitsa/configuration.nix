@@ -99,6 +99,40 @@
     };
   };
 
+  # If you want to use these, you'll need to give yourself permission with
+  # sudo chown <user>:<group> <mount_point>
+  fileSystems."/mnt/4TbInternal" = {
+    device = "/dev/disk/by-uuid/96191aeb-40d5-46c8-b4dc-75d263c749a9";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "users"
+      "x-gvfs-show"
+      "noatime"
+      "rw"
+      "suid"
+      "async"
+      "dev"
+      "exec"
+    ];
+  };
+
+  fileSystems."/mnt/1TbInternal" = {
+    device = "/dev/disk/by-uuid/e6c25061-70de-4bbf-9b29-63ad17585e07";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "users"
+      "x-gvfs-show"
+      "noatime"
+      "rw"
+      "suid"
+      "async"
+      "dev"
+      "exec"
+    ];
+  };
+
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave
