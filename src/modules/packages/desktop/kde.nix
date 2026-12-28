@@ -1,6 +1,9 @@
 { pkgs, lib, config, ... }:
 
 {
+  imports = [
+    ./sddm.nix
+  ];
   options = {
     desktop.plasma.enable = lib.mkEnableOption "Enable KDE Plasma.";
   };

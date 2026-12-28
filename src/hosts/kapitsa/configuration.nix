@@ -18,9 +18,9 @@
 
   desktop.plasma.enable = true;
 
-  services.displayManager = {
-    defaultSession = "sddm";
-  };
+  # services.displayManager = {
+  #   defaultSession = "sddm";
+  # };
 
   system-hardware = {
     nvidia = {
