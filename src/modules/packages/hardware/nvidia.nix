@@ -23,8 +23,8 @@
     hardware = {
       graphics.enable = true;
       nvidia = {
-        open = ! config.system-hardware.proprietary;
-        branch = config.system-hardware.branch;
+        open = ! config.system-hardware.nvidia.proprietary;
+        branch = config.system-hardware.nvidia.branch;
         modesetting.enable = true;
       };
     };

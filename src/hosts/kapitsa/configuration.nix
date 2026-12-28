@@ -22,6 +22,13 @@
     defaultSession = "sddm";
   };
 
+  system-hardware = {
+    nvidia = {
+      enable = true;
+      # branch = "stable";
+    };
+  };
+
   office = {
     finance.enable = true;
     libreoffice.enable = true;
