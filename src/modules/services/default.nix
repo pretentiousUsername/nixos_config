@@ -8,6 +8,7 @@
     ./printing.nix
     ./sops.nix
     ./syncthing.nix
+    ./flatpak.nix
   ];
 
   system-services = {
@@ -17,5 +18,6 @@
     firewall.enable = lib.mkDefault true;
     printing.enable = lib.mkDefault false;
     syncthing.enable = lib.mkDefault false;
+    flatpak.enable = lib.mkDefault false;
   };
 }

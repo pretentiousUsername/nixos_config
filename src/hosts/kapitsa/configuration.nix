@@ -42,6 +42,7 @@
   };
 
   gaming = {
+    gamemode.enable = true;
     steam.enable = true;
     heroic-launcher.enable = true;
   };
