@@ -34,7 +34,7 @@
   gaming = {
     steam.enable = true;
     heroic-launcher.enable = true;
-  }
+  };
 
   internet.chromium.enable = false;
 
@@ -46,7 +46,7 @@
   services.syncthing.settings.folders = {
     
     "Music" = {
-      devices = [ "molecule" "kapitsa" ];
+      devices = [ "molecule" "superfluid" ];
     };
 
     "Pictures" = {

@@ -43,7 +43,7 @@
           };
 
           "Music projects" = {
-            path = "/home/pines/'Music projects'";
+            path = "/home/pines/Music projects";
             ignorePerms = false;
           };
 
