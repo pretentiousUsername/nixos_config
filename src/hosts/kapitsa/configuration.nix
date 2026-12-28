@@ -113,7 +113,6 @@
       "async"
       "dev"
       "exec"
-      "utf8"
     ];
   };
 
@@ -130,7 +129,6 @@
       "async"
       "dev"
       "exec"
-      "utf8"
     ];
   };
 
