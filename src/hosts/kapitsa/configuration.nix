@@ -98,6 +98,26 @@
     };
   };
 
+  fileSystems."/run/media/4TbInternal" = {
+    device = "/dev/disk/by-uuid/96191aeb-40d5-46c8-b4dc-75d263c749a9";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "users"
+      "x-gvfs-show"
+    ];
+  };
+
+  fileSystems."/run/media/1TbInternal" = {
+    device = "/dev/disk/by-uuid/e6c25061-70de-4bbf-9b29-63ad17585e07";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "users"
+      "x-gvfs-show"
+    ];
+  };
+
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave
