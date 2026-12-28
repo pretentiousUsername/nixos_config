@@ -16,15 +16,19 @@
     subpixel.rgba = "rgb";
   };
 
-  desktop.plasma.enable = true;
+  desktop = {
+    plasma.enable = true;
+    plm.enable = true;
+  };
 
-  # services.displayManager = {
-  #   defaultSession = "sddm";
-  # };
+  services.displayManager = {
+    enable = true;
+    defaultSession = "plasma";
+  };
 
   system-hardware = {
     nvidia = {
-      enable = true;
+      enable = false;
       # branch = "stable";
     };
   };
@@ -49,7 +53,7 @@
   #   fonts.enable = true;
   # };
 
-  system-services.syncthing.enable = true;
+  system-services.syncthing.enable = false;
   services.syncthing.settings.folders = {
     
     "Music" = {

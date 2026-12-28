@@ -2,12 +2,13 @@
 
 {
   options = {
-    desktop.sddm.enable = lib.mkEnableOption "Use LightDM.";
+    desktop.sddm.enable = lib.mkEnableOption "Use SDDM.";
   };
 
   config = lib.mkIf config.desktop.sddm.enable {
-    services.xserver.displayManager.sddm = {
+    services.displayManager.sddm = {
       enable = true;
+      package = pkgs.kdePackages.sddm;
     };
   };
 }

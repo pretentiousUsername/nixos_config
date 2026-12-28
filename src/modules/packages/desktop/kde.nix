@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./plm.nix
     ./sddm.nix
   ];
   options = {
@@ -9,6 +10,7 @@
   };
 
   config = lib.mkIf config.desktop.plasma.enable {
+    services.xserver.enable = true;
     services.desktopManager.plasma6.enable = true;
   };
 }
