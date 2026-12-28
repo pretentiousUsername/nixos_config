@@ -28,8 +28,7 @@
 
   system-hardware = {
     nvidia = {
-      enable = false;
-      # branch = "stable";
+      enable = true;
     };
   };
 
