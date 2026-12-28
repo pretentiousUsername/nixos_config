@@ -52,7 +52,7 @@
   #   fonts.enable = true;
   # };
 
-  system-services.syncthing.enable = false;
+  system-services.syncthing.enable = true;
   services.syncthing.settings.folders = {
     
     "Music" = {
