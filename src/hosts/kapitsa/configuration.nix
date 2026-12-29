@@ -72,9 +72,11 @@
       devices = [ "superfluid" ];
     };
 
-    "Projects" = {
-      devices = [ "superfluid" ];
-    };
+    # I'm turning this off for now, since basically everything in Projects is
+    # synced with git, or something that's just not essential.
+    # "Projects" = {
+    #   devices = [ "superfluid" ];
+    # };
 
     "Music projects" = {
       devices = [ "superfluid" ];
