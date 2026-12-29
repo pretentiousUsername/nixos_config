@@ -19,6 +19,11 @@
         # follows = "nixpkgs-unstable";
     };
 
+    home-manager = {
+        url = "github:nix-community/home-manager";
+        follows = "nixpkgs";
+    };
+
     sops-nix = {
         url = "github:Mic92/sops-nix";
         # inputs.nixpkgs.follows = "nixpkgs"; # doesn't play well for some reason
