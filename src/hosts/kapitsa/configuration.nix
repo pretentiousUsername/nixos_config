@@ -42,6 +42,9 @@
   };
 
   gaming = {
+    # I play a fair amount of old games, like System Shock and DOOM, so I need
+    # fluidsynth if I want to hear their soundtracks.
+    midi.enable = true;
     gamemode.enable = true;
     steam.enable = true;
     heroic-launcher.enable = true;
